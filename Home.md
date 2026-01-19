@@ -8,3 +8,16 @@
 <img width="737" height="572" alt="스크린샷 2026-01-16 오후 4 18 44" src="https://github.com/user-attachments/assets/d5acaf57-a6b9-4e22-b1f8-608b01e38ff7" />
 
 <img width="477" height="381" alt="스크린샷 2026-01-19 오전 10 04 58" src="https://github.com/user-attachments/assets/ad70eea2-717c-451e-a5bd-397de320c2b9" />
+
+<img width="539" height="27" alt="스크린샷 2026-01-16 오후 4 36 00" src="https://github.com/user-attachments/assets/7c1585ad-ff80-4546-984d-a7e3fa9fd280" />
+
+<img width="663" height="90" alt="스크린샷 2026-01-16 오후 4 50 17" src="https://github.com/user-attachments/assets/b2ee5b94-c05c-46bb-8adf-e910d98eda98" />
+
+<img width="1128" height="410" alt="스크린샷 2026-01-16 오후 4 41 48" src="https://github.com/user-attachments/assets/9467aef6-11bd-4281-a7e8-8c62e769751c" />
+
++ 9000번 포트
+
++ elastic dns 연결
+
+
+
