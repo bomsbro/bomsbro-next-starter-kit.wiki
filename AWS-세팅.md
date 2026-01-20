@@ -15,6 +15,8 @@
 
 <img width="1128" height="410" alt="스크린샷 2026-01-16 오후 4 41 48" src="https://github.com/user-attachments/assets/9467aef6-11bd-4281-a7e8-8c62e769751c" />
 
+<img width="696" height="217" alt="image" src="https://github.com/user-attachments/assets/d9ebcfc5-8a94-4c9f-bc5b-7b3acc80bd92" />
+
 + 9000번 포트
 
 + elastic dns 연결
